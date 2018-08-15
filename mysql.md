@@ -11,3 +11,12 @@ password='123456'
 
 2. mariadb的安装与配置  
 https://www.linuxidc.com/Linux/2016-03/128880.htm  
+
+3. 查看数据库校对规则(字符排序规则)    
+```sql
+show collation;
+```
+4. 查看数据库字符编码  
+```sql
+show variables like '%char%';
+```
