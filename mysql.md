@@ -20,3 +20,11 @@ show collation;
 ```sql
 show variables like '%char%';
 ```
+５. 查看数据库字符排序规则    
+```sql
+show variables like '%coll%';
+```  
+6. 更改数据库的默认字符编码和排序规则(default_character_set default_collate)  
+```sql
+alter database <dbname> default character set utf8 default collate utf8_bin  
+```
